@@ -75,6 +75,7 @@ Make sure BepInEx and Nautilus are already installed before placing the mod file
 
 🗂️ File Structure
 BepInEx/
+
 └── plugins/
     └── NanoTanksMod/
         ├── NanoTanksMod.dll
