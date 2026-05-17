@@ -95,6 +95,7 @@ Nautilus — Subnautica modding API
 
 Both must be installed before using this mod.
 
+
 🌍 Localization
 The mod automatically detects your in-game language and loads the matching translation. All item names, descriptions, and PDA entries are fully translated in:
 LanguageStatusEnglish✅ CompleteGerman✅ CompletePolish✅ CompleteSpanish✅ CompleteFrench✅ CompleteRussian✅ CompleteChinese✅ Complete
